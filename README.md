@@ -4,13 +4,21 @@
 [![licență: MIT](https://img.shields.io/badge/licen%C8%9B%C4%83-MIT-0f6b8c)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24564871.svg)](https://doi.org/10.5281/zenodo.24564871)
 
-Analize climatice pe datele zilnice ANM pentru România, 1961 – prezent, grilă de 1 km, citite direct din cubul Zarr
-[`anm-daily-grids`](https://eocube.ro) de pe EOCube.ro. Un program local, cu interfața în browser, făcut pentru
-studenții de la masterat: se dezarhivează, se pornește cu dublu-clic, fără drepturi de administrator și fără Python
-instalat.
+**Clima ANM** este o aplicație pentru studiul climei României. Puteți compara temperaturile și precipitațiile
+din două perioade, cartografia tendințele și analiza seceta și extremele climatice la nivel național,
+pe județe sau în zone definite de utilizator.
 
-*English: a portable desktop program with a browser interface for climate analyses on Romania's daily 1 km gridded
-ANM data (1961–present), read from the EOCube.ro Zarr cube. Interface and documentation in Romanian.*
+De exemplu, puteți compara pe aceeași climatogramă regimul lunar al temperaturilor și precipitațiilor
+din perioadele **1961–1990** și **1991–2020** pentru un punct sau o zonă.
+
+Aplicația citește datele zilnice ANM din **1961 până în prezent**, pe o grilă de **1 km**, direct din cubul Zarr
+[`anm-daily-grids`](https://eocube.ro) de pe EOCube.ro. Rulează local, cu interfață în browser, fără drepturi
+de administrator sau instalare prealabilă de Python. Fiecare analiză salvează parametrii de calcul și un paragraf
+„Date și metode” în română și engleză.
+
+*English: Clima ANM is a local application for mapping climate trends, analysing drought and extremes, and
+comparing climate normals across Romania. It reads daily 1 km ANM grids (1961–present) from EOCube.ro.
+The browser interface and documentation are in Romanian.*
 
 ## Pornire
 
